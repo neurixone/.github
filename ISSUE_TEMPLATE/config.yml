@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product and account support
+    url: https://neurixone.com
+    about: For help with NeurixOne apps, your account or billing, contact us through neurixone.com or info@neurixone.com.
+  - name: Report a security issue
+    url: https://github.com/neurixone/.github/blob/main/SECURITY.md
+    about: Please report security issues privately, never in a public issue.

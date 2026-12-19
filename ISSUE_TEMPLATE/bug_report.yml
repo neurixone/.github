@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in this repository does not work as expected.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. For account or app support, email info@neurixone.com. For security issues, follow our security policy and do not open an issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected to see.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, tag or commit you are using.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, operating system and device.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Logs, screenshots or links that help.
